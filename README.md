@@ -1,2 +1,8 @@
 # cs-updates
-Release builds of Chalk Support
+
+Release files for automatic updates. No source code here.
+
+| Channel | Version |
+|---|---|
+| stable | (none) |
+| beta | 0.7.0 |
