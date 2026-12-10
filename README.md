@@ -5,4 +5,4 @@ Release files for automatic updates. No source code here.
 | Channel | Version |
 |---|---|
 | stable | (none) |
-| beta | 0.7.3 |
+| beta | 0.7.4 |
